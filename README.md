@@ -1,3 +1,5 @@
+> **ARCHIVED — Canonical repository moved to [https://github.com/Nano-Empire-Ai/nano-x402-client](https://github.com/Nano-Empire-Ai/nano-x402-client).**
+
 # Nano x402 Client SDK
 
 A Python client designed for AutoGPT, LangChain, and other autonomous agents to natively negotiate and settle `HTTP 402 Payment Required` challenges using Solana/Base USDC.
